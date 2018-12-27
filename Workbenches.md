@@ -1,3 +1,5 @@
+![Workbenches](https://github.com/pgcase/xobot/wiki/pics/Xobot-maket-v.0.3.SVG)
+
 Итак что мы имеем по воркбенчам :
 
 1. Дерево проекта слева, это основной браузер источников и объектов в них
