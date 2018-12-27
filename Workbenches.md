@@ -1,4 +1,4 @@
-![Workbenches](https://github.com/pgcase/xobot/wiki/pics/Xobot-maket-v.0.3.SVG)
+![Workbenches](https://raw.githubusercontent.com/wiki/pgcase/xobot/pics/Xobot-maket-v.0.3.svg)
 
 Итак что мы имеем по воркбенчам :
 
